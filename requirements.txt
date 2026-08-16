@@ -1,0 +1,28 @@
+# YOLOv11m Insulator Defect Detection - Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# Core deep-learning / computer-vision
+ultralytics>=8.3.0           # YOLOv11, SAM wrappers
+torch>=2.1.0                 # PyTorch (install CPU or CUDA build separately if needed)
+torchvision>=0.16.0
+
+# Image handling
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+
+# Numerical / data utilities
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.13.0
+
+# Progress bars
+tqdm>=4.65.0
+
+# YAML parsing
+PyYAML>=6.0
+
+# Hyperparameter optimisation (optional, only needed for HyperparameterOptimizer)
+optuna>=3.4.0

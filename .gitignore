@@ -1,0 +1,51 @@
+# =============================================
+# .gitignore — YOLOv11m Insulator Defect Detection
+# =============================================
+
+# ----- Model weights (large binary files) -----
+*.pt
+*.pth
+*.onnx
+*.torchscript
+*.engine
+*.tflite
+
+# ----- Training outputs -----
+runs/
+hparams.db
+
+# ----- Dataset directories (re-generate locally) -----
+data/
+*.yaml          # auto-generated data.yaml files (keep manually authored ones if needed)
+
+# ----- Evaluation & inference outputs -----
+model_evaluation/
+pipeline_results/
+
+# ----- Python cache -----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ----- Virtual environments -----
+venv/
+.venv/
+env/
+.env
+
+# ----- Jupyter artifacts (converted to .py) -----
+*.ipynb
+.ipynb_checkpoints/
+
+# ----- IDE / OS artifacts -----
+.DS_Store
+.idea/
+.vscode/
+*.swp
+Thumbs.db
